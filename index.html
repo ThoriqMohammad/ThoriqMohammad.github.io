@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammad Thoriq | Systems Engineer</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent: #38bdf8;
+            --card-bg: #1e293b;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+        header { margin-bottom: 3rem; }
+        h1 { font-size: 2.5rem; margin-bottom: 0.5rem; color: var(--text-main); }
+        h2 { font-size: 1.5rem; color: var(--accent); border-bottom: 1px solid var(--card-bg); padding-bottom: 0.5rem; margin-top: 3rem; }
+        .subtitle { font-size: 1.2rem; color: var(--text-muted); margin-bottom: 1.5rem; }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .links { display: flex; gap: 1rem; margin-top: 1rem; }
+        .project-card {
+            background-color: var(--card-bg);
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+            border: 1px solid #334155;
+            transition: transform 0.2s ease;
+        }
+        .project-card:hover { transform: translateY(-2px); border-color: var(--accent); }
+        .project-title { font-size: 1.25rem; font-weight: bold; margin-bottom: 0.5rem; display: flex; justify-content: space-between; }
+        .project-tech { font-size: 0.85rem; color: var(--text-muted); font-family: monospace; }
+        ul { padding-left: 1.5rem; }
+        li { margin-bottom: 0.5rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Mohammad Thoriq</h1>
+            <div class="subtitle">Systems Software Engineer | C Developer | Linux Enthusiast</div>
+            <p>Mathematics graduate transitioning into systems programming. I build low-level software with a focus on memory management, data structures, and Linux fundamentals.</p>
+            <div class="links">
+                <a href="https://github.com/ThoriqMohammad" target="_blank">GitHub</a>
+                <a href="https://www.linkedin.com/in/mohammad-thoriq-344a0031a/" target="_blank">LinkedIn</a>
+                <a href="mailto:thoriqmohammad89@gmail.com">Email</a>
+            </div>
+        </header>
+
+        <section>
+            <h2>Core Projects</h2>
+            
+            <div class="project-card">
+                <div class="project-title">
+                    <span>chash - Open-Addressed Hash Table</span>
+                    <span class="project-tech">C, Makefile, GitHub Actions</span>
+                </div>
+                <p>A production-ready hash table built from first principles.</p>
+                <ul>
+                    <li>Implemented Open Addressing with FNV-1a hashing and linear probing.</li>
+                    <li>Engineered dynamic resizing and tombstone deletion to maintain O(1) average lookup time.</li>
+                    <li>Integrated automated unit tests, AddressSanitizer, and Valgrind into a CI/CD pipeline via GitHub Actions.</li>
+                </ul>
+                <a href="https://github.com/ThoriqMohammad/chash" target="_blank">View Repository →</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-title">
+                    <span>C-Daily - Systems Portfolio</span>
+                    <span class="project-tech">C, Linux Syscalls</span>
+                </div>
+                <p>A daily practice repository covering advanced C concepts and Linux system programming.</p>
+                <ul>
+                    <li>Built foundational systems tools including a mini-shell, HTTP server, and custom memory allocator.</li>
+                    <li>Implemented cryptographic algorithms from scratch to understand bitwise operations and memory safety.</li>
+                </ul>
+                <a href="https://github.com/ThoriqMohammad/C-daily" target="_blank">View Repository →</a>
+            </div>
+        </section>
+
+        <section>
+            <h2>Technical Skills</h2>
+            <ul>
+                <li><strong>Languages:</strong> C (Primary), Python, Bash</li>
+                <li><strong>Systems & Linux:</strong> Linux Fundamentals (Debian/Ubuntu/Kali), Memory Management, Data Structures, Pointers, Processes, Sockets</li>
+                <li><strong>Tools:</strong> Git, GitHub Actions, Valgrind, GDB, Make, Nmap, Wireshark</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Continuous Learning</h2>
+            <p><strong>Cybersecurity Bootcamp</strong> | Dibimbing.id | 2026</p>
+            <ul>
+                <li>Gaining hands-on experience with Linux system administration, networking (TCP/IP), and low-level system security.</li>
+                <li>Utilizing Debian-based Linux distributions (Kali) for daily CLI operations and scripting.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Background</h2>
+            <p>Prior to software engineering, I spent 10+ years as a Mathematics Olympiad Tutor and Curriculum Developer. This background gave me an extremely strong foundation in algorithm design, logical deduction, and breaking down complex systems. I am a two-time Gold Medalist at the National Mathematics Olympiad (ONMIPA-PT).</p>
+        </section>
+    </div>
+</body>
+</html>
